@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Duarte Prime Imóveis – Landing Page</title>
+  <meta name="description" content="Recebeu seu apê novo em BH ou Contagem? Alugamos rápido e com segurança. Duarte Prime Imóveis." />
+  <meta property="og:title" content="Duarte Prime Imóveis – Alugamos seu imóvel recém entregue" />
+  <meta property="og:description" content="Gestão completa: divulgação, análise de inquilino, contrato digital e vistoria." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="" />
+  <meta name="theme-color" content="#0c2640" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --navy:#0c2640;      /* azul marinho */
+      --gold:#d4af37;      /* dourado */
+      --ink:#0f172a;       /* texto */
+      --bg:#ffffff;        /* fundo */
+      --muted:#64748b;     /* texto secundário */
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: 'Montserrat', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      color:var(--ink);
+      background:var(--bg);
+      -webkit-font-smoothing:antialiased;
+      line-height:1.5;
+    }
+    .wrap{
+      max-width:880px;
+      margin-inline:auto;
+      padding: clamp(18px, 3.5vw, 40px);
+    }
+    .card{
+      border:1px solid #e5e7eb;
+      border-radius:16px;
+      overflow:hidden;
+      box-shadow: 0 10px 25px rgba(12,38,64,.08);
+    }
+    .hero{
+      background: radial-gradient(1200px 400px at 70% -100px, rgba(255,255,255,.08) 0%, rgba(255,255,255,0) 60%), var(--navy);
+      color:#fff;
+      padding: clamp(28px, 6vw, 72px);
+      text-align:center;
+      position:relative;
+      isolation:isolate;
+    }
+    .logo{
+      display:inline-flex; align-items:center; gap:12px;
+      margin-bottom:12px; letter-spacing:.5px; font-weight:700;
+    }
+    .logo-badge{
+      width:42px; height:42px; border-radius:10px;
+      background:linear-gradient(135deg, var(--gold), #b9931b);
+      display:grid; place-items:center; color:var(--navy);
+      font-weight:800; font-size:22px;
+      box-shadow: inset 0 0 0 2px rgba(12,38,64,.25);
+    }
+    .hero h1{
+      margin:10px 0 6px; font-size:clamp(26px, 4.4vw, 42px);
+      font-weight:800; letter-spacing:.2px;
+    }
+    .hero p{margin:0; color:#e5e7eb; font-size:clamp(14px, 2.1vw, 18px)}
+    .actions{
+      display:grid; gap:14px;
+      grid-template-columns:1fr;
+      margin-top: clamp(18px, 3.5vw, 30px);
+    }
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center; gap:10px;
+      padding: 16px 18px; border-radius:12px; border:0; cursor:pointer;
+      font-weight:700; text-decoration:none; transition:.2s ease transform, .2s ease box-shadow;
+      box-shadow: 0 8px 16px rgba(12,38,64,.15);
+    }
+    .btn:active{transform: translateY(1px)}
+    .btn-primary{ background: var(--gold); color:#0b1726; }
+    .btn-outline{ background:#ffffff; color:var(--navy); border:2px solid rgba(12,38,64,.15); }
+    .btn-whatsapp{ background:#25D366; color:#06371e; }
+    .section{
+      padding: clamp(22px, 4vw, 40px);
+      background:#fff;
+    }
+    .list{ display:grid; gap:10px; margin:0; padding-left:20px }
+    .list li{ margin:4px 0 }
+    .grid{
+      display:grid; gap:22px; grid-template-columns:1fr;
+    }
+    .feature{
+      border:1px solid #eef2f7; border-radius:14px; padding:18px;
+      background:linear-gradient(180deg, #fff, #f9fafb);
+    }
+    .kicker{ text-transform:uppercase; letter-spacing:.18em; color:var(--muted); font-size:12px; font-weight:700 }
+    .title{ font-size: clamp(18px, 3.2vw, 28px); margin:6px 0 12px; color:var(--navy) }
+    .footer{
+      padding:20px; text-align:center; color:var(--muted); font-size:14px; background:#fafafa; border-top:1px solid #eef2f7
+    }
+    @media (min-width: 720px){
+      .actions{ grid-template-columns: 1.2fr .8fr .8fr }
+      .grid{ grid-template-columns: 1fr 1fr 1fr }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="card">
+      <header class="hero">
+        <div class="logo">
+          <span class="logo-badge">D</span>
+          <span>Duarte Prime Imóveis</span>
+        </div>
+        <h1>Recebeu seu apê novo em BH ou Contagem?</h1>
+        <p>Alugamos rápido, com segurança e zero burocracia.</p>
+
+        <div class="actions">
+          <a class="btn btn-whatsapp" href="https://wa.me/5531992558860?text=Olá,+acabei+de+receber+meu+imóvel+e+quero+colocar+para+alugar." target="_blank" rel="noopener">Falar agora no WhatsApp</a>
+          <a class="btn btn-primary" href="#como-funciona">Como funciona</a>
+          <a class="btn btn-outline" href="https://wa.me/5531992558860" target="_blank" rel="noopener">Falar com um consultor</a>
+        </div>
+      </header>
+
+      <section id="como-funciona" class="section">
+        <div class="kicker">Gestão completa</div>
+        <h2 class="title">Nós cuidamos de tudo para você</h2>
+        <div class="grid">
+          <div class="feature">
+            <strong>Divulgação profissional</strong>
+            <p>Fotos, descrição e anúncio em portais e redes para máxima velocidade de locação.</p>
+          </div>
+          <div class="feature">
+            <strong>Análise do inquilino</strong>
+            <p>Crédito, comprovação de renda e checagem completa para reduzir risco de inadimplência.</p>
+          </div>
+          <div class="feature">
+            <strong>Contrato digital & vistoria</strong>
+            <p>Assinatura eletrônica, laudo detalhado e registro fotográfico.</p>
+          </div>
+        </div>
+
+        <ul class="list">
+          <li>Atendimento BH, Contagem e Região Metropolitana</li>
+          <li>Publicação no mesmo dia útil (após recebimento dos dados)</li>
+          <li>Relatórios e acompanhamento pelo WhatsApp</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-label="Chamada final">
+        <h2 class="title">Pronto para começar?</h2>
+        <p>Clique abaixo e envie as informações do seu imóvel. Nossa equipe retorna ainda hoje.</p>
+        <div class="actions" style="margin-top:12px">
+          <a class="btn btn-whatsapp" href="https://wa.me/5531992558860?text=Quero+anunciar+meu+imóvel+recém+entregue+com+a+Duarte+Prime+Imóveis." target="_blank" rel="noopener">Anunciar meu imóvel agora</a>
+          <a class="btn btn-outline" href="#topo">Voltar ao topo</a>
+        </div>
+      </section>
+
+      <footer class="footer">
+        Duarte Prime Imóveis – Especialistas em imóveis recém entregues • BH • Contagem • Região Metropolitana<br/>
+        WhatsApp: (31) 99255-8860
+      </footer>
+    </div>
+  </main>
+</body>
+</html>
